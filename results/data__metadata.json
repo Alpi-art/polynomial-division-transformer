@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "train_examples": 20000,
+  "val_examples": 2000,
+  "test_id_examples": 2000,
+  "test_ood_examples": 2000,
+  "train_quotient_degree": [
+    1,
+    3
+  ],
+  "test_id_quotient_degree": [
+    1,
+    3
+  ],
+  "test_ood_quotient_degree": [
+    4,
+    5
+  ],
+  "coeff_range": [
+    -5,
+    5
+  ],
+  "divisor_type": "monic linear x+b",
+  "task": "polynomial long division",
+  "target_format": "Q=<quotient>;R=<remainder>"
+}

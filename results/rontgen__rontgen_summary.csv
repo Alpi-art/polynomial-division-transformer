@@ -1,0 +1,13 @@
+checkpoint,kind,question,target,prediction,correct,file
+step0000,ID,"DIV(4*x^3+15*x^2-25*x-4,x+5)",Q=4*x^2-5*x;R=-4,,0,rontgen/step0000_ID.pt
+step0000,OOD,"DIV(-5*x^6-9*x^5+3*x^4+4*x^3+7*x^2+8*x+1,x+2)",Q=-5*x^5+x^4+x^3+2*x^2+3*x+2;R=-3,2222222222222222222222222222222222------------------------------,0,rontgen/step0000_OOD.pt
+step1000,ID,"DIV(4*x^3+15*x^2-25*x-4,x+5)",Q=4*x^2-5*x;R=-4,Q=4*x^2-5*x-1;R=-5,0,rontgen/step1000_ID.pt
+step1000,OOD,"DIV(-5*x^6-9*x^5+3*x^4+4*x^3+7*x^2+8*x+1,x+2)",Q=-5*x^5+x^4+x^3+2*x^2+3*x+2;R=-3,Q=-5*x^2*x^2;R=-4,0,rontgen/step1000_OOD.pt
+step2000,ID,"DIV(4*x^3+15*x^2-25*x-4,x+5)",Q=4*x^2-5*x;R=-4,Q=4*x^2-5;R=-4,0,rontgen/step2000_ID.pt
+step2000,OOD,"DIV(-5*x^6-9*x^5+3*x^4+4*x^3+7*x^2+8*x+1,x+2)",Q=-5*x^5+x^4+x^3+2*x^2+3*x+2;R=-3,Q=5*x^2+3;R=1,0,rontgen/step2000_OOD.pt
+step3000,ID,"DIV(4*x^3+15*x^2-25*x-4,x+5)",Q=4*x^2-5*x;R=-4,Q=4*x^2-5*x;R=-4,1,rontgen/step3000_ID.pt
+step3000,OOD,"DIV(-5*x^6-9*x^5+3*x^4+4*x^3+7*x^2+8*x+1,x+2)",Q=-5*x^5+x^4+x^3+2*x^2+3*x+2;R=-3,Q=-5*x^2+4*x^2*x^2+x^2+x^2+x^2+x^2+x^2+x+x^2+x^2+2+x+2+2;R=4*x-2,0,rontgen/step3000_OOD.pt
+step4000,ID,"DIV(4*x^3+15*x^2-25*x-4,x+5)",Q=4*x^2-5*x;R=-4,Q=4*x^2-5*x;R=-4,1,rontgen/step4000_ID.pt
+step4000,OOD,"DIV(-5*x^6-9*x^5+3*x^4+4*x^3+7*x^2+8*x+1,x+2)",Q=-5*x^5+x^4+x^3+2*x^2+3*x+2;R=-3,Q=-5*x^2+4*x^2*x^2*x^2+x^2+x^2+x^2+x^2+x^2+x^2+x^2+x^2+2+x^2+2+2,0,rontgen/step4000_OOD.pt
+best,ID,"DIV(4*x^3+15*x^2-25*x-4,x+5)",Q=4*x^2-5*x;R=-4,Q=4*x^2-5*x;R=-4,1,rontgen/best_ID.pt
+best,OOD,"DIV(-5*x^6-9*x^5+3*x^4+4*x^3+7*x^2+8*x+1,x+2)",Q=-5*x^5+x^4+x^3+2*x^2+3*x+2;R=-3,Q=-5*x^2+x^2+4*x^2*x^2+x^2+x^2+x^2+4*x^2+x^2+x^2+4*x^2+x^2+x+2+x,0,rontgen/best_OOD.pt
